@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Food Classifier",
+  "version": "1.0.0",
+  "description": "Phân loại các món ăn bằng cách chọn vùng trên trang web",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Food Classifier - Bấm đây để bắt đầu chọn"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["utils.js", "content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}

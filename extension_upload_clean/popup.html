@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Classifier</title>
+    <style>
+        body {
+            width: 300px;
+            margin: 0;
+            padding: 16px;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f6f7f9;
+            color: #1f2937;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        .card {
+            padding: 16px;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            background: #ffffff;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+        }
+
+        .eyebrow {
+            margin-bottom: 8px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #6b7280;
+        }
+
+        h2 {
+            margin: 0 0 8px 0;
+            font-size: 18px;
+            line-height: 1.3;
+            color: #111827;
+        }
+
+        .info {
+            margin-bottom: 16px;
+            font-size: 13px;
+            line-height: 1.5;
+            color: #4b5563;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid #111827;
+            border-radius: 10px;
+            background: #111827;
+            color: #ffffff;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+        }
+
+        button:hover {
+            transform: translateY(-1px);
+            background: #1f2937;
+            border-color: #1f2937;
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        .status {
+            margin-top: 12px;
+            font-size: 12px;
+            line-height: 1.4;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="eyebrow">Food Classifier</div>
+        <h2>Chọn vùng món ăn để phân loại</h2>
+        <div class="info">
+            Bấm nút bên dưới để bật chế độ chọn vùng trên trang hiện tại.
+        </div>
+        <button id="startBtn">Bắt đầu chọn</button>
+        <div class="status">
+            Kéo chuột để chọn vùng, nhấn ESC để hủy.
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
